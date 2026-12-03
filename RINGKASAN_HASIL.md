@@ -93,6 +93,52 @@ File: `results/e2_ensemble/ablation_summary.csv`.
 
 ---
 
+## E7. Uji pada dataset publik eksternal (permintaan Pak Faris, 3 Desember 2026)
+
+Data Roboflow `sampah-jbpjr` berasal dari sesi foto yang sama dengan data latihan, jadi tidak bisa membuktikan
+kinerja pada foto baru. E7 menguji model **tanpa training apa pun** pada dua dataset publik yang punya artikel ilmiah.
+Skrip: `scripts/e7_public_dataset.py`. **Hasil Excel: `results/e7_public/e7_public_results.xlsx`**
+(sheet "data sources" berisi sitasi, DOI, lisensi, dan jumlah data).
+
+| Dataset | Artikel | Data | Isi |
+|---|---|---|---|
+| TACO v1.0 | Proença & Simões (2020), arXiv:2003.06975; dipakai di Majchrowska dkk. (2022), *Waste Management* 138:274–284 | Zenodo 10.5281/zenodo.3587843, CC BY 4.0 | 1.500 foto sampah di lingkungan nyata, 4.784 objek, 60 kategori |
+| PlastOPol 1.0 | Córdova dkk. (2022), *Sensors* 22(2):548, doi:10.3390/s22020548 | Zenodo 10.5281/zenodo.5829156, CC BY 4.0 | 2.418 foto sampah di lingkungan nyata, 5.300 objek, 1 kelas |
+
+**Masalah label yang berbeda:** merek Indonesia tidak ada di dataset ini, jadi penilaiannya dilakukan di tingkat yang
+sama-sama dimiliki: **jenis benda** (botol, kaleng, gelas, kardus/karton, bungkus) dan **ada/tidaknya sampah** (tanpa
+kelas). Padanan kategori TACO → jenis ada di `data/public_mapping/taco_to_type.csv` (1.494 objek kemasan). Kategori
+tanpa padanan (puntung rokok, tutup botol, kertas, dll.) diabaikan: deteksi di atasnya tidak dihitung benar atau salah.
+
+**Hasil pada ambang aplikasi (keyakinan 0,5, IoU 0,5):**
+
+| Model | Validasi sendiri: recall / precision kemasan | TACO: recall / precision kemasan | TACO: mAP@50 per jenis | PlastOPol: recall / precision semua sampah |
+|---|---|---|---|---|
+| YOLOv8n-OIv7 | 5,7% / 100% | 1,9% / 18,3% | 23,7% | 1,2% / 27,3% |
+| YOLO11n-Obj365 | 15,6% / 81,1% | 6,0% / 66,2% | 16,8% | 3,2% / 87,9% |
+| Ensemble v8 + v11 (aplikasi) | 16,6% / 82,1% | 6,8% / 37,6% | 19,2% | 3,9% / 51,7% |
+| **Model merek train34** | **90,1% / 92,3%** | **3,5% / 7,4%** | **0,4%** | **4,9% / 9,6%** |
+| Model merek + ensemble | 90,6% / 88,1% | 9,6% / 15,5% | 7,1% | 8,5% / 15,6% |
+
+**Artinya:**
+- **Model merek tidak bekerja di luar data dan kondisi fotonya sendiri.** Recall turun dari 90% menjadi 3–5%.
+  Model ini juga banyak salah deteksi: dari 699 deteksi di TACO, hanya 7% yang mengenai kemasan. Di contoh
+  `examples_taco_brand_model.jpg`, tiga kaleng yang jelas terlihat pun tidak terdeteksi.
+- Hasilnya sama ketika foto di-*stretch* ke 640×640 seperti data latihan (recall 3,7%), jadi penurunan ini bukan
+  karena prapemrosesan.
+- Model pretrained (dan ensemble) juga hanya menemukan 1–7% sampah, tetapi bila mendeteksi, jenisnya sering benar
+  (precision tingkat jenis 88–95% di TACO).
+- Kesimpulan untuk diskusi/keterbatasan: akurasi tinggi di Table 1 berlaku untuk 60 merek dan kondisi foto
+  pengumpulan data (Yogyakarta, April 2025), **belum** untuk sampah umum di lingkungan lain.
+
+**Catatan teknis (berlaku juga untuk E2):** fungsi `match` memasangkan objek ke prediksi berindeks terkecil, jadi
+prediksi harus urut dari keyakinan tertinggi. Di E2, prediksi model pretrained keluar dalam urutan acak (urutan `set`
+Python), sehingga **mAP tingkat objek** (kolom `mAP50`/`mAP50_95` baris `object` di `ablation_summary.csv`) berubah
+setiap kali dijalankan. Recall, precision, dan mAP per jenis E2 (yang dipakai di ringkasan dan naskah) **tidak
+terpengaruh** dan cocok persis dengan E7. E7 sudah mengurutkan prediksi.
+
+---
+
 ## E3. Kecepatan dan biaya komputasi (menjawab Reviewer 1 poin 7, Reviewer 2 poin 8)
 
 CPU saja, foto HP ukuran penuh (3072×4096). File: `results/e3_speed/`.

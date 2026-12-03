@@ -1,0 +1,4 @@
+dataset,images_used,objects_all_litter,objects_with_WESTA_type,images_with_size_mismatch
+own validation split,195,395,385.0,0
+TACO,1500,4784,1494.0,0
+PlastOPol,2418,5300,,0

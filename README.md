@@ -12,6 +12,7 @@ recalculates from saved detections. No model is trained here. Inputs are only re
 |---|---|
 | `scripts/` | All experiment scripts (see the table below). `common.py` holds the shared paths and helpers. |
 | `data/westa_tables/` | Class-mapping, average-mass and emission-factor tables, copied unmodified from the WESTA backend (`backend/jsons/`). |
+| `data/public_mapping/` | Mapping of public-dataset categories to WESTA object types (E7). |
 | `results/` | Outputs (CSV tables and figures) as reported in the article. |
 | `RINGKASAN_HASIL.md` | Summary of the results (in Indonesian). |
 
@@ -32,6 +33,7 @@ recalculates from saved detections. No model is trained here. Inputs are only re
 | `e5_carbon_sensitivity.py` | E5: mass and CO2e from brand detections, plus one-at-a-time sensitivity | `results/e5_carbon/` |
 | `e5b_carbon_literature.py` | E5b: literature packaging masses and EPA WARM v16 scenarios | `results/e5_carbon/` |
 | `e6_robustness.py` | E6: robustness of the brand model to darkening, blur, JPEG, low resolution and occlusion | `results/e6_robustness/` |
+| `e7_public_dataset.py` | E7: external test on published public litter datasets never used for training (TACO, PlastOPol), per object type and class-agnostic; Excel workbook with data sources | `results/e7_public/` |
 
 E5 and E5b need no images or models. They recompute from
 `results/e4_audit/brand_detections.csv` and the tables in `data/westa_tables/`, so they run
@@ -58,6 +60,20 @@ rf.workspace("deteksi-botol").project("sampah-jbpjr").version(8).download("yolov
 ```
 
 Extract each version into the folder named in the table, under `$WESTA_DATA_DIR`.
+
+### External test datasets (E7)
+
+E7 uses two published public datasets as external test data. Nothing is trained on them.
+
+| Dataset | Article | Data (Zenodo) | License | Local folder |
+|---|---|---|---|---|
+| TACO v1.0, 1,500 images, 60 categories | Proença & Simões (2020), [arXiv:2003.06975](https://arxiv.org/abs/2003.06975); used in Majchrowska et al. (2022), *Waste Management* 138:274–284, [doi:10.1016/j.wasman.2021.12.001](https://doi.org/10.1016/j.wasman.2021.12.001) | [10.5281/zenodo.3587843](https://doi.org/10.5281/zenodo.3587843) | CC BY 4.0 | `public datasets/TACO/` |
+| PlastOPol 1.0, 2,418 images, one class ("Trash") | Córdova et al. (2022), *Sensors* 22(2):548, [doi:10.3390/s22020548](https://doi.org/10.3390/s22020548) | [10.5281/zenodo.5829156](https://doi.org/10.5281/zenodo.5829156) | CC BY 4.0 | `public datasets/PlastOPol/` |
+
+Unzip each archive into its local folder under `$WESTA_DATA_DIR`. For TACO only `TACO/data/` is needed
+(it holds `annotations.json`). PlastOPol contains two inner archives: unzip both, giving `annotations/full_plastopol.json`
+and `images/`.
+TACO categories are mapped to WESTA object types in `data/public_mapping/taco_to_type.csv`.
 
 ## Setup
 
@@ -91,6 +107,8 @@ For E3, point `WESTA_APP_DIR` to a checkout of the WESTA application (the defaul
 | Item | Reason | How to obtain or regenerate |
 |---|---|---|
 | Roboflow dataset (v8, v9) | Hosted publicly elsewhere | Roboflow Universe, see [Dataset](#dataset) |
+| TACO and PlastOPol images (E7) | Hosted publicly elsewhere; about 10 GB | Zenodo, see [External test datasets](#external-test-datasets-e7) |
+| E7 prediction cache (`public datasets/_cache/*.npz`) | Derived, large | Written by `e7_public_dataset.py` on its first run |
 | Model weights (`best.pt`, pretrained `.pt`) | Size | Available from the authors on request |
 | Raw smartphone photos (`data-collection-1`, used in E3 and E4) | Size; they contain location metadata | Available from the authors on request |
 | Per-photo GPS coordinates (`results/e4_audit/photos.csv`) | Location privacy | Written by `e4_audit_figures.py` from the photo EXIF data |

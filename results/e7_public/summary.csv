@@ -1,0 +1,36 @@
+dataset,config,level,P_at_conf0.5,R_at_conf0.5,F1_at_conf0.5,mAP50,mAP50_95,n_gt,n_pred_at_conf0.5
+own validation split,yolov8n_oiv7,type,1.0000,0.0519,0.0988,0.1707,0.1414,385,20
+own validation split,yolov8n_oiv7,object_packaging,1.0000,0.0571,0.1081,0.3696,0.2812,385,22
+own validation split,yolov8n_oiv7,object_all_litter,1.0000,0.0557,0.1055,0.3745,0.2858,395,22
+own validation split,yolo11n_obj365,type,0.9600,0.1247,0.2207,0.1103,0.0932,385,50
+own validation split,yolo11n_obj365,object_packaging,0.8108,0.1558,0.2614,0.3677,0.3146,385,74
+own validation split,yolo11n_obj365,object_all_litter,0.8052,0.1570,0.2627,0.3719,0.3190,395,77
+own validation split,ensemble_v8_v11,type,0.9623,0.1325,0.2329,0.1317,0.1098,385,53
+own validation split,ensemble_v8_v11,object_packaging,0.8205,0.1662,0.2765,0.3750,0.3169,385,78
+own validation split,ensemble_v8_v11,object_all_litter,0.8148,0.1671,0.2773,0.3790,0.3216,395,81
+own validation split,brand_train34,type,0.9229,0.9013,0.9120,0.9296,0.7945,385,376
+own validation split,brand_train34,object_packaging,0.9229,0.9013,0.9120,0.9613,0.8459,385,376
+own validation split,brand_train34,object_all_litter,0.9249,0.9038,0.9142,0.9623,0.8482,395,386
+own validation split,brand_plus_ensemble,type,0.9407,0.9065,0.9233,0.9019,0.7570,385,371
+own validation split,brand_plus_ensemble,object_packaging,0.8813,0.9065,0.8937,0.9396,0.8252,385,396
+own validation split,brand_plus_ensemble,object_all_litter,0.8799,0.9089,0.8941,0.9407,0.8277,395,408
+TACO,yolov8n_oiv7,type,0.9474,0.0120,0.0238,0.2373,0.2032,1494,19
+TACO,yolov8n_oiv7,object_packaging,0.1830,0.0187,0.0340,0.0522,0.0353,1494,153
+TACO,yolov8n_oiv7,object_all_litter,0.2188,0.0073,0.0142,0.0456,0.0300,4784,160
+TACO,yolo11n_obj365,type,0.9091,0.0402,0.0769,0.1685,0.1346,1494,66
+TACO,yolo11n_obj365,object_packaging,0.6618,0.0602,0.1104,0.2615,0.2018,1494,136
+TACO,yolo11n_obj365,object_all_litter,0.7288,0.0270,0.0520,0.1879,0.1412,4784,177
+TACO,ensemble_v8_v11,type,0.8750,0.0422,0.0805,0.1924,0.1551,1494,72
+TACO,ensemble_v8_v11,object_packaging,0.3764,0.0683,0.1156,0.1406,0.1074,1494,271
+TACO,ensemble_v8_v11,object_all_litter,0.4639,0.0309,0.0580,0.1002,0.0741,4784,319
+TACO,brand_train34,type,0.0190,0.0087,0.0119,0.0037,0.0022,1494,684
+TACO,brand_train34,object_packaging,0.0744,0.0348,0.0474,0.0123,0.0080,1494,699
+TACO,brand_train34,object_all_litter,0.1123,0.0171,0.0297,0.0114,0.0075,4784,730
+TACO,brand_plus_ensemble,type,0.1024,0.0489,0.0662,0.0705,0.0571,1494,713
+TACO,brand_plus_ensemble,object_packaging,0.1549,0.0957,0.1183,0.0695,0.0529,1494,923
+TACO,brand_plus_ensemble,object_all_litter,0.2170,0.0454,0.0750,0.0530,0.0385,4784,1000
+PlastOPol,yolov8n_oiv7,object_all_litter,0.2731,0.0117,0.0224,0.1347,0.0952,5300,227
+PlastOPol,yolo11n_obj365,object_all_litter,0.8789,0.0315,0.0608,0.3568,0.2715,5300,190
+PlastOPol,ensemble_v8_v11,object_all_litter,0.5173,0.0394,0.0733,0.2338,0.1766,5300,404
+PlastOPol,brand_train34,object_all_litter,0.0960,0.0489,0.0648,0.0180,0.0118,5300,2698
+PlastOPol,brand_plus_ensemble,object_all_litter,0.1560,0.0849,0.1100,0.0647,0.0465,5300,2885

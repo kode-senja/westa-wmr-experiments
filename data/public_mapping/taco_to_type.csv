@@ -1,0 +1,61 @@
+taco_id,supercategory,category,westa_type,note
+0,Aluminium foil,Aluminium foil,ignore,no WESTA class
+1,Battery,Battery,ignore,no WESTA class
+2,Blister pack,Aluminium blister pack,ignore,no WESTA class
+3,Blister pack,Carded blister pack,ignore,no WESTA class
+4,Bottle,Other plastic bottle,bottle,
+5,Bottle,Clear plastic bottle,bottle,
+6,Bottle,Glass bottle,bottle,same object form; WESTA brand classes are PET bottles
+7,Bottle cap,Plastic bottle cap,ignore,cap alone; WESTA labels whole bottles
+8,Bottle cap,Metal bottle cap,ignore,cap alone; WESTA labels whole bottles
+9,Broken glass,Broken glass,ignore,fragment
+10,Can,Food Can,can,
+11,Can,Aerosol,ignore,not a food or drink container
+12,Can,Drink can,can,
+13,Carton,Toilet tube,ignore,not a box
+14,Carton,Other carton,carton,
+15,Carton,Egg carton,carton,
+16,Carton,Drink carton,carton,
+17,Carton,Corrugated carton,carton,
+18,Carton,Meal carton,carton,
+19,Carton,Pizza box,carton,
+20,Cup,Paper cup,cup,disposable cup
+21,Cup,Disposable plastic cup,cup,
+22,Cup,Foam cup,cup,disposable cup
+23,Cup,Glass cup,ignore,not disposable packaging
+24,Cup,Other plastic cup,cup,
+25,Food waste,Food waste,ignore,no WESTA class
+26,Glass jar,Glass jar,ignore,no WESTA class
+27,Lid,Plastic lid,ignore,lid alone
+28,Lid,Metal lid,ignore,lid alone
+29,Other plastic,Other plastic,ignore,undefined plastic piece
+30,Paper,Magazine paper,ignore,no WESTA class
+31,Paper,Tissues,ignore,no WESTA class
+32,Paper,Wrapping paper,ignore,no WESTA class
+33,Paper,Normal paper,ignore,no WESTA class
+34,Paper bag,Paper bag,ignore,no WESTA class
+35,Paper bag,Plastified paper bag,ignore,no WESTA class
+36,Plastic bag & wrapper,Plastic film,ignore,film fragment; not a whole pouch or wrapper
+37,Plastic bag & wrapper,Six pack rings,ignore,no WESTA class
+38,Plastic bag & wrapper,Garbage bag,ignore,no WESTA class
+39,Plastic bag & wrapper,Other plastic wrapper,pouch_wrapper,
+40,Plastic bag & wrapper,Single-use carrier bag,pouch_wrapper,"E2 maps OIv7 'Plastic bag' to pouch_wrapper"
+41,Plastic bag & wrapper,Polypropylene bag,ignore,no WESTA class
+42,Plastic bag & wrapper,Crisp packet,pouch_wrapper,
+43,Plastic container,Spread tub,ignore,no WESTA class
+44,Plastic container,Tupperware,ignore,no WESTA class
+45,Plastic container,Disposable food container,ignore,no WESTA class
+46,Plastic container,Foam food container,ignore,no WESTA class
+47,Plastic container,Other plastic container,ignore,no WESTA class
+48,Plastic glooves,Plastic glooves,ignore,only 4 objects; WESTA 'other' type not evaluated
+49,Plastic utensils,Plastic utensils,ignore,no WESTA class
+50,Pop tab,Pop tab,ignore,no WESTA class
+51,Rope & strings,Rope & strings,ignore,no WESTA class
+52,Scrap metal,Scrap metal,ignore,no WESTA class
+53,Shoe,Shoe,ignore,no WESTA class
+54,Squeezable tube,Squeezable tube,ignore,no WESTA class
+55,Straw,Plastic straw,ignore,no WESTA class
+56,Straw,Paper straw,ignore,no WESTA class
+57,Styrofoam piece,Styrofoam piece,ignore,fragment
+58,Unlabeled litter,Unlabeled litter,ignore,no category
+59,Cigarette,Cigarette,ignore,no WESTA class

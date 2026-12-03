@@ -1,0 +1,51 @@
+type,dataset,config,level,P_at_conf0.5,R_at_conf0.5,F1_at_conf0.5,mAP50,mAP50_95,n_gt,n_pred_at_conf0.5
+bottle,own validation split,yolov8n_oiv7,type,1.0000,0.0613,0.1156,0.4453,0.3413,326,20
+cup,own validation split,yolov8n_oiv7,type,0.0000,0.0000,0.0000,0.0000,0.0000,37,0
+can,own validation split,yolov8n_oiv7,type,0.0000,0.0000,0.0000,0.3278,0.2990,9,0
+carton,own validation split,yolov8n_oiv7,type,0.0000,0.0000,0.0000,0.0599,0.0539,4,0
+pouch_wrapper,own validation split,yolov8n_oiv7,type,0.0000,0.0000,0.0000,0.0206,0.0129,9,0
+bottle,own validation split,yolo11n_obj365,type,1.0000,0.1472,0.2567,0.3802,0.3186,326,48
+cup,own validation split,yolo11n_obj365,type,0.0000,0.0000,0.0000,0.0463,0.0277,37,0
+can,own validation split,yolo11n_obj365,type,0.0000,0.0000,0.0000,0.0721,0.0721,9,1
+carton,own validation split,yolo11n_obj365,type,0.0000,0.0000,0.0000,0.0531,0.0478,4,1
+pouch_wrapper,own validation split,yolo11n_obj365,type,0.0000,0.0000,0.0000,0.0000,0.0000,9,0
+bottle,own validation split,ensemble_v8_v11,type,1.0000,0.1564,0.2706,0.4132,0.3419,326,51
+cup,own validation split,ensemble_v8_v11,type,0.0000,0.0000,0.0000,0.0466,0.0279,37,0
+can,own validation split,ensemble_v8_v11,type,0.0000,0.0000,0.0000,0.1188,0.1128,9,1
+carton,own validation split,ensemble_v8_v11,type,0.0000,0.0000,0.0000,0.0591,0.0531,4,1
+pouch_wrapper,own validation split,ensemble_v8_v11,type,0.0000,0.0000,0.0000,0.0211,0.0132,9,0
+bottle,own validation split,brand_train34,type,0.9395,0.9049,0.9219,0.9678,0.8572,326,314
+cup,own validation split,brand_train34,type,0.8947,0.9189,0.9067,0.9454,0.8040,37,38
+can,own validation split,brand_train34,type,0.6667,0.6667,0.6667,0.8216,0.5883,9,9
+carton,own validation split,brand_train34,type,0.6667,1.0000,0.8000,0.9950,0.9039,4,6
+pouch_wrapper,own validation split,brand_train34,type,0.8889,0.8889,0.8889,0.9180,0.8191,9,9
+bottle,own validation split,brand_plus_ensemble,type,0.9519,0.9110,0.9310,0.9622,0.8515,326,312
+cup,own validation split,brand_plus_ensemble,type,0.9444,0.9189,0.9315,0.9472,0.8048,37,36
+can,own validation split,brand_plus_ensemble,type,0.6667,0.6667,0.6667,0.6872,0.5430,9,9
+carton,own validation split,brand_plus_ensemble,type,0.8000,1.0000,0.8889,0.9950,0.7710,4,5
+pouch_wrapper,own validation split,brand_plus_ensemble,type,0.8889,0.8889,0.8889,0.9180,0.8146,9,9
+bottle,TACO,yolov8n_oiv7,type,1.0000,0.0319,0.0618,0.2099,0.1696,439,14
+cup,TACO,yolov8n_oiv7,type,0.0000,0.0000,0.0000,0.3739,0.3295,186,0
+can,TACO,yolov8n_oiv7,type,0.0000,0.0000,0.0000,0.2661,0.2345,263,0
+carton,TACO,yolov8n_oiv7,type,0.8000,0.0163,0.0319,0.2552,0.2189,246,5
+pouch_wrapper,TACO,yolov8n_oiv7,type,0.0000,0.0000,0.0000,0.0817,0.0636,360,0
+bottle,TACO,yolo11n_obj365,type,0.9706,0.0752,0.1395,0.2130,0.1663,439,34
+cup,TACO,yolo11n_obj365,type,0.6667,0.0430,0.0808,0.1038,0.0758,186,12
+can,TACO,yolo11n_obj365,type,1.0000,0.0456,0.0873,0.3476,0.2867,263,12
+carton,TACO,yolo11n_obj365,type,0.8750,0.0285,0.0551,0.1779,0.1443,246,8
+pouch_wrapper,TACO,yolo11n_obj365,type,0.0000,0.0000,0.0000,0.0000,0.0000,360,0
+bottle,TACO,ensemble_v8_v11,type,0.9714,0.0774,0.1435,0.2192,0.1722,439,35
+cup,TACO,ensemble_v8_v11,type,0.6667,0.0430,0.0808,0.1037,0.0757,186,12
+can,TACO,ensemble_v8_v11,type,1.0000,0.0456,0.0873,0.3550,0.2955,263,12
+carton,TACO,ensemble_v8_v11,type,0.6923,0.0366,0.0695,0.1995,0.1661,246,13
+pouch_wrapper,TACO,ensemble_v8_v11,type,0.0000,0.0000,0.0000,0.0845,0.0658,360,0
+bottle,TACO,brand_train34,type,0.0341,0.0273,0.0303,0.0070,0.0052,439,352
+cup,TACO,brand_train34,type,0.0000,0.0000,0.0000,0.0002,0.0001,186,304
+can,TACO,brand_train34,type,0.0000,0.0000,0.0000,0.0079,0.0038,263,2
+carton,TACO,brand_train34,type,0.1000,0.0041,0.0078,0.0023,0.0011,246,10
+pouch_wrapper,TACO,brand_train34,type,0.0000,0.0000,0.0000,0.0015,0.0009,360,16
+bottle,TACO,brand_plus_ensemble,type,0.1194,0.0979,0.1076,0.0587,0.0510,439,360
+cup,TACO,brand_plus_ensemble,type,0.0265,0.0430,0.0328,0.0170,0.0137,186,302
+can,TACO,brand_plus_ensemble,type,0.8571,0.0456,0.0866,0.1950,0.1557,263,14
+carton,TACO,brand_plus_ensemble,type,0.4762,0.0407,0.0749,0.0768,0.0620,246,21
+pouch_wrapper,TACO,brand_plus_ensemble,type,0.0000,0.0000,0.0000,0.0050,0.0034,360,16
