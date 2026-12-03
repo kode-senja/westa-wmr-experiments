@@ -37,6 +37,28 @@ E5 and E5b need no images or models. They recompute from
 `results/e4_audit/brand_detections.csv` and the tables in `data/westa_tables/`, so they run
 directly from this repository.
 
+## Dataset
+
+The annotated dataset is public on Roboflow Universe under **CC BY 4.0**:
+**Sampah** (workspace `deteksi-botol`, project `sampah-jbpjr`):
+<https://universe.roboflow.com/deteksi-botol/sampah-jbpjr>
+
+| Version | Pre-processing | Used in | Local folder expected by the scripts |
+|---|---|---|---|
+| [v8](https://universe.roboflow.com/deteksi-botol/sampah-jbpjr/dataset/8) | Resize to 640×640 (stretch) | All experiments | `yolo datasets/Stretch Augmented No Test/` |
+| [v9](https://universe.roboflow.com/deteksi-botol/sampah-jbpjr/dataset/9) | Resize to fit within 640×640 | Export comparison in E1 only | `yolo datasets/Cropped Augmented No Test/` |
+
+Each version has 2,535 images (2,340 train, 195 validation) with 60 brand-and-capacity classes, in YOLOv11 format.
+Download each version from its Universe page (*Download Dataset*, then *YOLOv11*), or with the `roboflow` Python package:
+
+```python
+from roboflow import Roboflow
+rf = Roboflow(api_key="YOUR_API_KEY")  # free Roboflow account
+rf.workspace("deteksi-botol").project("sampah-jbpjr").version(8).download("yolov11")
+```
+
+Extract each version into the folder named in the table, under `$WESTA_DATA_DIR`.
+
 ## Setup
 
 Requires Python 3.12 and [uv](https://docs.astral.sh/uv/).
@@ -52,8 +74,8 @@ Point `WESTA_DATA_DIR` to the folder that holds them (the default is `~/Download
 ```text
 $WESTA_DATA_DIR/
 ├── yolo datasets/
-│   ├── Stretch Augmented No Test/     # Roboflow export v8 (60 classes)
-│   ├── Cropped Augmented No Test/     # Roboflow export v9
+│   ├── Stretch Augmented No Test/     # Roboflow v8 (see Dataset)
+│   ├── Cropped Augmented No Test/     # Roboflow v9 (see Dataset)
 │   └── data-collection-1/             # 599 raw smartphone photos (E3, E4)
 ├── yolo models results/train34|train36/weights/best.pt
 └── DO BCKP/
@@ -68,8 +90,15 @@ For E3, point `WESTA_APP_DIR` to a checkout of the WESTA application (the defaul
 
 | Item | Reason | How to obtain or regenerate |
 |---|---|---|
-| Roboflow datasets, raw photos, model weights | Size and data ownership | Available from the authors on request |
+| Roboflow dataset (v8, v9) | Hosted publicly elsewhere | Roboflow Universe, see [Dataset](#dataset) |
+| Model weights (`best.pt`, pretrained `.pt`) | Size | Available from the authors on request |
+| Raw smartphone photos (`data-collection-1`, used in E3 and E4) | Size; they contain location metadata | Available from the authors on request |
 | Per-photo GPS coordinates (`results/e4_audit/photos.csv`) | Location privacy | Written by `e4_audit_figures.py` from the photo EXIF data |
 | Degraded image sets of E6 (`results/e6_robustness/*/images`, about 730 MB) | Size; they are derived from the dataset | `e6_robustness.py` (fixed seed) |
 | Ultralytics validation images (`val_batch*.jpg`) and secondary curves | Size; they contain dataset photos | Re-run E1/E6. Only `confusion_matrix_normalized.png` and `PR_curve.png` are kept for each run |
 | Generated `data.yaml` files and label caches | They contain local absolute paths | Written automatically by the scripts |
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE).
+The Roboflow dataset is licensed under CC BY 4.0 by its publisher.
