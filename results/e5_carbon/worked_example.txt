@@ -1,0 +1,4 @@
+Worked example (one detected bottle, landfilling):
+  mass M = 30 g = 0.030 kg (project table 'Bottle')
+  EF = 0.022046 kg CO2e/kg ('Mixed Plastics'; EPA WARM landfilling, 0.02 MTCO2e per short ton)
+  E = M x EF = 0.030 x 0.022046 = 0.000661 kg CO2e

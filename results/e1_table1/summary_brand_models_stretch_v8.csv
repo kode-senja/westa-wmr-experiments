@@ -1,0 +1,5 @@
+model,dataset,images,instances,classes_evaluated,precision,recall,mAP50,mAP50_95,inference_ms_per_image,weights_MB
+train34_yolo11n_det,stretch_v8,195,395,60,0.8209,0.8575,0.9198,0.8135,123.8806,5.5278
+train36_yolo11m_det,stretch_v8,195,395,60,0.9035,0.8671,0.9409,0.8620,665.6211,40.6384
+train2_yolo11n_seg,stretch_v8,195,395,60,0.9047,0.8304,0.9301,0.8189,161.3449,6.0739
+train4_yolo12n_seg,stretch_v8,195,395,60,0.8083,0.8619,0.9157,0.8134,209.9153,6.1204

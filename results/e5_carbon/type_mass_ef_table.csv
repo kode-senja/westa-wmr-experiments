@@ -1,0 +1,7 @@
+type,weight_key,mass_g,ef_category,ef_kgCO2e_per_kg
+bottle,Bottle,30,Mixed Plastics,0.022046
+cup,Cup,100,Mixed Plastics,0.022046
+can,Tin Can,150,Mixed Metals,0.022046
+carton,Box,100,Corrugated Containers,1.1023
+pouch_wrapper,Plastic Bag,20,Mixed Plastics,0.022046
+other,Glove,100,Mixed Plastics,0.022046

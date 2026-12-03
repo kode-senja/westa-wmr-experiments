@@ -1,0 +1,11 @@
+varied,change,co2e_kg,change_in_co2e
+mass,-50%,1.6661,-50%
+emission_factor,-50%,1.6661,-50%
+mass,-25%,2.4992,-25%
+emission_factor,-25%,2.4992,-25%
+mass,+0%,3.3323,+0%
+emission_factor,+0%,3.3323,+0%
+mass,+25%,4.1653,+25%
+emission_factor,+25%,4.1653,+25%
+mass,+50%,4.9984,+50%
+emission_factor,+50%,4.9984,+50%

@@ -1,0 +1,36 @@
+brand_class,type,material,mass_g,mass_min_g,mass_max_g,basis,old_project_table_g
+Ades 600,bottle,PET,14.30,12.87,15.73,PET literature,30
+Amo Spark,bottle,PET,14.30,10.70,27.50,"PET, capacity unknown (600 mL assumed)",30
+Aqua 1500,bottle,PET,27.50,24.75,30.25,PET literature,30
+Aqua 330,bottle,PET,10.70,9.63,11.77,PET literature,30
+Aqua 600,bottle,PET,14.30,12.87,15.73,PET literature,30
+Aqua Gelas,cup,Mixed Plastics,100.00,50.00,150.00,"project table (assumption, +/-50%)",100
+Botol Plastik,bottle,PET,14.30,10.70,27.50,"PET, capacity unknown (600 mL assumed)",30
+Bungkus Es Krim Campina,pouch_wrapper,Mixed Plastics,20.00,10.00,30.00,"project table (assumption, +/-50%)",20
+Cap Kaki Tiga 200,bottle,PET,8.97,6.72,11.21,PET interpolated,30
+Cleo 220,bottle,PET,9.23,6.92,11.54,PET interpolated,30
+Club 600,bottle,PET,14.30,12.87,15.73,PET literature,30
+Coca Cola Botol Kecil 330,bottle,PET,10.70,9.63,11.77,PET literature,30
+Cup Plastik,cup,Mixed Plastics,100.00,50.00,150.00,"project table (assumption, +/-50%)",100
+Gramoxone 500,bottle,PET,12.97,9.72,16.21,PET interpolated,30
+Hydro Plus 350,bottle,PET,10.97,8.22,13.71,PET interpolated,30
+Indomaret 200,bottle,PET,8.97,6.72,11.21,PET interpolated,30
+Indomaret 330,bottle,PET,10.70,9.63,11.77,PET literature,30
+Indomaret 600,bottle,PET,14.30,12.87,15.73,PET literature,30
+Kardus Olive,carton,Corrugated Containers,100.00,50.00,150.00,"project table (assumption, +/-50%)",100
+Lawson Mineral 600,bottle,PET,14.30,12.87,15.73,PET literature,30
+Le Minerale 1500,bottle,PET,27.50,24.75,30.25,PET literature,30
+Le Minerale 600,bottle,PET,14.30,12.87,15.73,PET literature,30
+Milku 200,bottle,PET,8.97,6.72,11.21,PET interpolated,30
+Nui 450,bottle,PET,12.30,9.23,15.38,PET interpolated,30
+Pelangi 220,bottle,PET,9.23,6.92,11.54,PET interpolated,30
+Pelangi Gelas,cup,Mixed Plastics,100.00,50.00,150.00,"project table (assumption, +/-50%)",100
+Pocari Sweat 500,bottle,PET,12.97,9.72,16.21,PET interpolated,30
+Prima 600,bottle,PET,14.30,12.87,15.73,PET literature,30
+Pristine 600,bottle,PET,14.30,12.87,15.73,PET literature,30
+Purelife 600,bottle,PET,14.30,12.87,15.73,PET literature,30
+Sarung Tangan Plastik,other,Mixed Plastics,100.00,50.00,150.00,"project table (assumption, +/-50%)",100
+Sosoft Full,pouch_wrapper,Mixed Plastics,20.00,10.00,30.00,"project table (assumption, +/-50%)",20
+Teh Pucuk 250,bottle,PET,9.63,7.22,12.04,PET interpolated,30
+Toyagama 330,bottle,PET,10.70,9.63,11.77,PET literature,30
+Unknown,other,Mixed Plastics,100.00,50.00,150.00,"project table (assumption, +/-50%)",100

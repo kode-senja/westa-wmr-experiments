@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.cache
+
+# E6: perturbed datasets (regenerate with scripts/e6_robustness.py)
+results/e6_robustness/*/images/
+results/e6_robustness/*/labels/
+
+# Generated data.yaml files (contain absolute local paths)
+results/**/data*.yaml
+results/e1_table1/sessions/
+
+# Ultralytics validation output: keep only the key plots
+results/**/ultralytics_runs/**/*.jpg
+results/**/ultralytics_runs/**/*.png
+!results/**/ultralytics_runs/**/confusion_matrix_normalized.png
+!results/**/ultralytics_runs/**/PR_curve.png
+
+# Raw per-photo GPS coordinates (privacy); detection CSVs carry no location
+results/e4_audit/photos.csv

@@ -1,0 +1,8 @@
+Worked example (literature masses)
+PET bottle 600 mL: M = 14.3 g = 0.0143 kg
+  landfill (EPA Hub Table 9 / WARM): 0.0143 x 0.022 = 0.31 g CO2e
+  combustion (WARM PET): 0.0143 x 1.367 = 19.5 g CO2e
+  recycling (WARM PET): 0.0143 x (-1.146) = -16.4 g CO2e
+Aluminium can 330 mL: M = 13.34 g
+  landfill: 0.01334 x 0.022 = 0.29 g CO2e; recycling: 0.01334 x (-10.064) = -134 g CO2e
+Transport is not added: the landfill factor already includes collection and transport to the disposal site.

@@ -1,0 +1,13 @@
+threads,config,median_ms,p90_ms
+1,yolov8n_oiv7,46.7,49.8
+1,yolo11n_obj365,43.9,45.4
+1,brand_train34_yolo11n,41.8,43.4
+1,ensemble_v8_v11_sequential,90.7,95.0
+2,yolov8n_oiv7,45.0,46.3
+2,yolo11n_obj365,43.5,44.8
+2,brand_train34_yolo11n,41.7,43.9
+2,ensemble_v8_v11_sequential,88.3,90.5
+4,yolov8n_oiv7,44.6,46.9
+4,yolo11n_obj365,43.6,46.5
+4,brand_train34_yolo11n,41.7,43.8
+4,ensemble_v8_v11_sequential,88.7,92.6

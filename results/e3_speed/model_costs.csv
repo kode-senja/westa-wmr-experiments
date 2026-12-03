@@ -1,0 +1,4 @@
+model,weights_MB,parameters_M,GFLOPs_640,load_ms
+yolov8n_oiv7,7.227,3.498,10.562,26.464
+yolo11n_obj365,5.753,2.736,7.214,16.968
+brand_train34_yolo11n,5.528,2.602,6.502,14.300

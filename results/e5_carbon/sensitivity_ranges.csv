@@ -1,0 +1,6 @@
+case,mass_kg,co2e_hub_landfill_kg
+old project weight table (as in E5),58.0500,3.3323
+literature masses (central),39.9206,2.9326
+literature masses (min),24.8340,1.5737
+literature masses (max),56.1879,4.3174
+"literature masses, carton factor WARM (0.198) instead of Hub (1.102)",39.9206,1.2127

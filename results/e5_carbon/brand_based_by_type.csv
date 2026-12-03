@@ -1,0 +1,6 @@
+type,items,mass_kg,co2e_kg
+bottle,1081,32.4300,0.7150
+cup,185,18.5000,0.4079
+other,44,4.4000,0.0970
+pouch_wrapper,41,0.8200,0.0181
+carton,19,1.9000,2.0944

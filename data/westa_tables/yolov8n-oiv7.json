@@ -1,0 +1,2467 @@
+{
+  "Mixed Metals": [
+    {
+      "id": "175",
+      "name": "Dumbbell"
+    },
+    {
+      "id": "197",
+      "name": "Flute"
+    },
+    {
+      "id": "204",
+      "name": "Fork"
+    },
+    {
+      "id": "234",
+      "name": "Hammer"
+    },
+    {
+      "id": "296",
+      "name": "Kitchen Knife"
+    },
+    {
+      "id": "298",
+      "name": "Ladder"
+    },
+    {
+      "id": "351",
+      "name": "Necklace"
+    },
+    {
+      "id": "435",
+      "name": "Saxophone"
+    },
+    {
+      "id": "438",
+      "name": "Scissors"
+    },
+    {
+      "id": "441",
+      "name": "Screwdriver"
+    },
+    {
+      "id": "460",
+      "name": "Sink"
+    },
+    {
+      "id": "483",
+      "name": "Spoon"
+    },
+    {
+      "id": "556",
+      "name": "Trombone"
+    },
+    {
+      "id": "559",
+      "name": "Trumpet"
+    },
+    {
+      "id": "14",
+      "name": "Axe"
+    },
+    {
+      "id": "58",
+      "name": "Bottle Opener"
+    },
+    {
+      "id": "68",
+      "name": "Bronze Sculpture"
+    },
+    {
+      "id": "74",
+      "name": "Bust"
+    },
+    {
+      "id": "87",
+      "name": "Cannon"
+    },
+    {
+      "id": "83",
+      "name": "Can Opener"
+    },
+    {
+      "id": "118",
+      "name": "Cocktail Shaker"
+    },
+    {
+      "id": "124",
+      "name": "Coin"
+    },
+    {
+      "id": "144",
+      "name": "Crown"
+    },
+    {
+      "id": "150",
+      "name": "Dagger"
+    },
+    {
+      "id": "177",
+      "name": "Earrings"
+    },
+    {
+      "id": "211",
+      "name": "Frying Pan"
+    },
+    {
+      "id": "292",
+      "name": "Kitchen Knife"
+    },
+    {
+      "id": "293",
+      "name": "Kitchen Utensil"
+    },
+    {
+      "id": "294",
+      "name": "Kitchenware"
+    },
+    {
+      "id": "299",
+      "name": "Ladle"
+    },
+    {
+      "id": "338",
+      "name": "Mixing Bowl"
+    },
+    {
+      "id": "350",
+      "name": "Nail (Construction)"
+    },
+    {
+      "id": "406",
+      "name": "Pressure Cooker"
+    },
+    {
+      "id": "480",
+      "name": "Spatula"
+    },
+    {
+      "id": "512",
+      "name": "Sword"
+    },
+    {
+      "id": "520",
+      "name": "Faucet"
+    },
+    {
+      "id": "535",
+      "name": "Tin Can"
+    },
+    {
+      "id": "568",
+      "name": "Vehicle Registration Plate"
+    },
+    {
+      "id": "572",
+      "name": "Waffle Iron"
+    },
+    {
+      "id": "584",
+      "name": "Whisk"
+    },
+    {
+      "id": "593",
+      "name": "Wok"
+    },
+    {
+      "id": "595",
+      "name": "Oven"
+    },
+    {
+      "id": "598",
+      "name": "Wrench"
+    },
+    {
+      "id": "110",
+      "name": "Chisel"
+    },
+    {
+      "id": "130",
+      "name": "Container"
+    },
+    {
+      "id": "208",
+      "name": "French Horn"
+    },
+    {
+      "id": "240",
+      "name": "Harmonica"
+    },
+    {
+      "id": "254",
+      "name": "Horizontal Bar"
+    },
+    {
+      "id": "392",
+      "name": "Pizza Cutter"
+    },
+    {
+      "id": "458",
+      "name": "Shower"
+    },
+    {
+      "id": "541",
+      "name": "Tool"
+    }
+  ],
+  "Mixed Plastics": [
+    {
+      "id": "57",
+      "name": "Bottle"
+    },
+    {
+      "id": "286",
+      "name": "Jug"
+    },
+    {
+      "id": "60",
+      "name": "Bowl / Basin"
+    },
+    {
+      "id": "121",
+      "name": "Coffee Cup"
+    },
+    {
+      "id": "172",
+      "name": "Drinking Straw"
+    },
+    {
+      "id": "198",
+      "name": "Flying Disc"
+    },
+    {
+      "id": "390",
+      "name": "Pitcher (Container)"
+    },
+    {
+      "id": "576",
+      "name": "Waste Container"
+    },
+    {
+      "id": "394",
+      "name": "Plastic Bag"
+    },
+    {
+      "id": "431",
+      "name": "Salt and Pepper Shakers"
+    }
+  ],
+  "Mixed Recyclables": [
+    {
+      "id": "26",
+      "name": "Baseball Bat"
+    },
+    {
+      "id": "111",
+      "name": "Chopsticks"
+    },
+    {
+      "id": "545",
+      "name": "Towel"
+    },
+    {
+      "id": "149",
+      "name": "Cutting Board"
+    },
+    {
+      "id": "145",
+      "name": "Crutch"
+    }
+  ],
+  "Mixed Electronics": [
+    {
+      "id": "50",
+      "name": "Blender"
+    },
+    {
+      "id": "80",
+      "name": "Calculator"
+    },
+    {
+      "id": "103",
+      "name": "Chainsaw"
+    },
+    {
+      "id": "113",
+      "name": "Clock"
+    },
+    {
+      "id": "159",
+      "name": "Dishwasher"
+    },
+    {
+      "id": "214",
+      "name": "Gas Stove"
+    },
+    {
+      "id": "231",
+      "name": "Hair Dryer"
+    },
+    {
+      "id": "289",
+      "name": "Kettle"
+    },
+    {
+      "id": "301",
+      "name": "Lamp"
+    },
+    {
+      "id": "303",
+      "name": "Lantern"
+    },
+    {
+      "id": "360",
+      "name": "Oven"
+    },
+    {
+      "id": "419",
+      "name": "Refrigerator"
+    },
+    {
+      "id": "436",
+      "name": "Scale"
+    },
+    {
+      "id": "526",
+      "name": "Telephone"
+    },
+    {
+      "id": "537",
+      "name": "Toaster"
+    },
+    {
+      "id": "552",
+      "name": "Treadmill"
+    },
+    {
+      "id": "4",
+      "name": "Alarm Clock"
+    },
+    {
+      "id": "123",
+      "name": "Coffee Machine"
+    },
+    {
+      "id": "134",
+      "name": "Corded Phone"
+    },
+    {
+      "id": "157",
+      "name": "Digital Clock"
+    },
+    {
+      "id": "170",
+      "name": "Drill (Tool)"
+    },
+    {
+      "id": "187",
+      "name": "Fax"
+    },
+    {
+      "id": "194",
+      "name": "Flashlight"
+    },
+    {
+      "id": "200",
+      "name": "Food Processor"
+    },
+    {
+      "id": "236",
+      "name": "Hand Dryer"
+    },
+    {
+      "id": "245",
+      "name": "Heater"
+    },
+    {
+      "id": "252",
+      "name": "Home Appliance"
+    },
+    {
+      "id": "272",
+      "name": "Humidifier"
+    },
+    {
+      "id": "278",
+      "name": "iPod"
+    },
+    {
+      "id": "291",
+      "name": "Home Appliance"
+    },
+    {
+      "id": "308",
+      "name": "Lamp"
+    },
+    {
+      "id": "309",
+      "name": "Light Switch"
+    },
+    {
+      "id": "329",
+      "name": "Fan"
+    },
+    {
+      "id": "332",
+      "name": "Microwave Oven"
+    },
+    {
+      "id": "337",
+      "name": "Mixer"
+    },
+    {
+      "id": "339",
+      "name": "Cell Phone"
+    },
+    {
+      "id": "405",
+      "name": "Power Plugs and Sockets"
+    },
+    {
+      "id": "415",
+      "name": "Ratchet (Device)"
+    },
+    {
+      "id": "448",
+      "name": "Segway"
+    },
+    {
+      "id": "450",
+      "name": "Sewing Machine"
+    },
+    {
+      "id": "467",
+      "name": "Slow Cooker"
+    },
+    {
+      "id": "516",
+      "name": "Tablet Computer"
+    },
+    {
+      "id": "573",
+      "name": "Wall Clock"
+    },
+    {
+      "id": "575",
+      "name": "Washing Machine / Dryer"
+    },
+    {
+      "id": "100",
+      "name": "Ceiling Fan"
+    },
+    {
+      "id": "94",
+      "name": "Cassette Deck"
+    },
+    {
+      "id": "109",
+      "name": "Chime"
+    },
+    {
+      "id": "228",
+      "name": "Grinder"
+    },
+    {
+      "id": "349",
+      "name": "Musical Keyboard"
+    },
+    {
+      "id": "357",
+      "name": "Organ (Musical Instrument)"
+    },
+    {
+      "id": "439",
+      "name": "Scoreboard"
+    },
+    {
+      "id": "543",
+      "name": "Flashlight"
+    }
+  ],
+  "Mixed Paper": [
+    {
+      "id": "539",
+      "name": "Toilet Paper"
+    },
+    {
+      "id": "368",
+      "name": "Paper Towel"
+    },
+    {
+      "id": "180",
+      "name": "Envelope"
+    },
+    {
+      "id": "403",
+      "name": "Poster"
+    }
+  ],
+  "Mixed MSW (Municipal Solid Waste)": [
+    {
+      "id": "15",
+      "name": "Backpack"
+    },
+    {
+      "id": "20",
+      "name": "Balloon"
+    },
+    {
+      "id": "27",
+      "name": "Baseball Glove"
+    },
+    {
+      "id": "31",
+      "name": "Bathtub"
+    },
+    {
+      "id": "34",
+      "name": "Bed"
+    },
+    {
+      "id": "40",
+      "name": "Belt"
+    },
+    {
+      "id": "48",
+      "name": "Binoculars"
+    },
+    {
+      "id": "66",
+      "name": "Briefcase"
+    },
+    {
+      "id": "85",
+      "name": "Candle"
+    },
+    {
+      "id": "101",
+      "name": "Cello"
+    },
+    {
+      "id": "104",
+      "name": "Chair"
+    },
+    {
+      "id": "122",
+      "name": "Coffee Table"
+    },
+    {
+      "id": "135",
+      "name": "Cosmetics"
+    },
+    {
+      "id": "136",
+      "name": "Couch"
+    },
+    {
+      "id": "153",
+      "name": "Desk"
+    },
+    {
+      "id": "173",
+      "name": "Drum"
+    },
+    {
+      "id": "181",
+      "name": "Eraser"
+    },
+    {
+      "id": "193",
+      "name": "Flag"
+    },
+    {
+      "id": "222",
+      "name": "Golf Ball"
+    },
+    {
+      "id": "230",
+      "name": "Guitar"
+    },
+    {
+      "id": "243",
+      "name": "Hat"
+    },
+    {
+      "id": "248",
+      "name": "Helmet"
+    },
+    {
+      "id": "249",
+      "name": "High Heels"
+    },
+    {
+      "id": "295",
+      "name": "Kite"
+    },
+    {
+      "id": "314",
+      "name": "Lipstick"
+    },
+    {
+      "id": "352",
+      "name": "Nightstand"
+    },
+    {
+      "id": "363",
+      "name": "Paddle"
+    },
+    {
+      "id": "377",
+      "name": "Pencil Case"
+    },
+    {
+      "id": "384",
+      "name": "Piano"
+    },
+    {
+      "id": "388",
+      "name": "Pillow"
+    },
+    {
+      "id": "461",
+      "name": "Skateboard"
+    },
+    {
+      "id": "471",
+      "name": "Snowboard"
+    },
+    {
+      "id": "490",
+      "name": "Stapler"
+    },
+    {
+      "id": "494",
+      "name": "Stool"
+    },
+    {
+      "id": "506",
+      "name": "Surfboard"
+    },
+    {
+      "id": "529",
+      "name": "Racket"
+    },
+    {
+      "id": "530",
+      "name": "Tent"
+    },
+    {
+      "id": "533",
+      "name": "Tie"
+    },
+    {
+      "id": "542",
+      "name": "Toothbrush"
+    },
+    {
+      "id": "555",
+      "name": "Tripod"
+    },
+    {
+      "id": "562",
+      "name": "Umbrella"
+    },
+    {
+      "id": "569",
+      "name": "Violin"
+    },
+    {
+      "id": "583",
+      "name": "Wheelchair"
+    },
+    {
+      "id": "0",
+      "name": "Accordion"
+    },
+    {
+      "id": "1",
+      "name": "Adhesive Tape"
+    },
+    {
+      "id": "13",
+      "name": "Auto Part"
+    },
+    {
+      "id": "19",
+      "name": "Ball"
+    },
+    {
+      "id": "22",
+      "name": "Band-aid"
+    },
+    {
+      "id": "25",
+      "name": "Barrel / Bucket"
+    },
+    {
+      "id": "23",
+      "name": "Banjo"
+    },
+    {
+      "id": "30",
+      "name": "Bathroom Cabinet"
+    },
+    {
+      "id": "29",
+      "name": "Bathroom Accessory"
+    },
+    {
+      "id": "44",
+      "name": "Bicycle Wheel"
+    },
+    {
+      "id": "43",
+      "name": "Bicycle Helmet"
+    },
+    {
+      "id": "45",
+      "name": "Bidet"
+    },
+    {
+      "id": "47",
+      "name": "Billiard Table"
+    },
+    {
+      "id": "55",
+      "name": "Bookcase"
+    },
+    {
+      "id": "56",
+      "name": "Boot"
+    },
+    {
+      "id": "59",
+      "name": "Bow and Arrow"
+    },
+    {
+      "id": "64",
+      "name": "Brassiere"
+    },
+    {
+      "id": "61",
+      "name": "Bowling Equipment"
+    },
+    {
+      "id": "77",
+      "name": "Cabinet / Shelf"
+    },
+    {
+      "id": "115",
+      "name": "Clothing"
+    },
+    {
+      "id": "116",
+      "name": "Coat"
+    },
+    {
+      "id": "107",
+      "name": "Chest of Drawers"
+    },
+    {
+      "id": "114",
+      "name": "Closet"
+    },
+    {
+      "id": "168",
+      "name": "Drawer"
+    },
+    {
+      "id": "182",
+      "name": "Face Powder"
+    },
+    {
+      "id": "196",
+      "name": "Flowerpot"
+    },
+    {
+      "id": "202",
+      "name": "Football Helmet"
+    },
+    {
+      "id": "203",
+      "name": "Footwear"
+    },
+    {
+      "id": "212",
+      "name": "Furniture"
+    },
+    {
+      "id": "218",
+      "name": "Glove"
+    },
+    {
+      "id": "220",
+      "name": "Goggles"
+    },
+    {
+      "id": "237",
+      "name": "Handbag / Satchel"
+    },
+    {
+      "id": "250",
+      "name": "Hiking Equipment"
+    },
+    {
+      "id": "275",
+      "name": "Infant Bed"
+    },
+    {
+      "id": "290",
+      "name": "Dining Table"
+    },
+    {
+      "id": "318",
+      "name": "Luggage"
+    },
+    {
+      "id": "317",
+      "name": "Loveseat"
+    },
+    {
+      "id": "348",
+      "name": "Musical Instrument"
+    },
+    {
+      "id": "432",
+      "name": "Sandal"
+    },
+    {
+      "id": "475",
+      "name": "Soap Dispenser"
+    },
+    {
+      "id": "481",
+      "name": "Spice Rack"
+    },
+    {
+      "id": "484",
+      "name": "Sports Equipment"
+    },
+    {
+      "id": "503",
+      "name": "Suitcase"
+    },
+    {
+      "id": "547",
+      "name": "Toy"
+    },
+    {
+      "id": "570",
+      "name": "Volleyball"
+    },
+    {
+      "id": "574",
+      "name": "Wardrobe"
+    },
+    {
+      "id": "585",
+      "name": "Blackboard / Whiteboard"
+    },
+    {
+      "id": "386",
+      "name": "Picture Frame"
+    },
+    {
+      "id": "429",
+      "name": "Tape Measure / Ruler"
+    },
+    {
+      "id": "141",
+      "name": "Cricket Ball"
+    },
+    {
+      "id": "428",
+      "name": "Rugby Ball"
+    },
+    {
+      "id": "528",
+      "name": "Tennis Ball"
+    },
+    {
+      "id": "93",
+      "name": "Cart"
+    },
+    {
+      "id": "97",
+      "name": "Cat Furniture"
+    },
+    {
+      "id": "133",
+      "name": "Cooking Spray"
+    },
+    {
+      "id": "137",
+      "name": "Countertop"
+    },
+    {
+      "id": "138",
+      "name": "Cowboy Hat"
+    },
+    {
+      "id": "147",
+      "name": "Cupboard"
+    },
+    {
+      "id": "148",
+      "name": "Curtain"
+    },
+    {
+      "id": "155",
+      "name": "Diaper"
+    },
+    {
+      "id": "156",
+      "name": "Dice"
+    },
+    {
+      "id": "164",
+      "name": "Door"
+    },
+    {
+      "id": "165",
+      "name": "Door Handle"
+    },
+    {
+      "id": "169",
+      "name": "Dress"
+    },
+    {
+      "id": "183",
+      "name": "Tissue"
+    },
+    {
+      "id": "185",
+      "name": "Fashion Accessory"
+    },
+    {
+      "id": "188",
+      "name": "Fedora"
+    },
+    {
+      "id": "189",
+      "name": "Filing Cabinet"
+    },
+    {
+      "id": "232",
+      "name": "Hair Spray"
+    },
+    {
+      "id": "241",
+      "name": "Harp"
+    },
+    {
+      "id": "242",
+      "name": "Harpsichord"
+    },
+    {
+      "id": "274",
+      "name": "Indoor Rower"
+    },
+    {
+      "id": "280",
+      "name": "Jacket"
+    },
+    {
+      "id": "281",
+      "name": "Jacuzzi"
+    },
+    {
+      "id": "283",
+      "name": "Jeans"
+    },
+    {
+      "id": "161",
+      "name": "Dog Bed"
+    },
+    {
+      "id": "162",
+      "name": "Doll"
+    },
+    {
+      "id": "325",
+      "name": "Maracas"
+    },
+    {
+      "id": "334",
+      "name": "Miniskirt"
+    },
+    {
+      "id": "353",
+      "name": "Oboe"
+    },
+    {
+      "id": "367",
+      "name": "Paper Cutter"
+    },
+    {
+      "id": "369",
+      "name": "Parachute"
+    },
+    {
+      "id": "376",
+      "name": "Pen / Pencil"
+    },
+    {
+      "id": "378",
+      "name": "Pencil Sharpener"
+    },
+    {
+      "id": "380",
+      "name": "Perfume"
+    },
+    {
+      "id": "382",
+      "name": "Personal Care"
+    },
+    {
+      "id": "383",
+      "name": "Personal Flotation Device"
+    },
+    {
+      "id": "397",
+      "name": "Plumbing Fixture"
+    },
+    {
+      "id": "410",
+      "name": "Punching Bag"
+    },
+    {
+      "id": "413",
+      "name": "Racket"
+    },
+    {
+      "id": "424",
+      "name": "Ring Binder"
+    },
+    {
+      "id": "437",
+      "name": "Scarf"
+    },
+    {
+      "id": "442",
+      "name": "Sculpture"
+    },
+    {
+      "id": "447",
+      "name": "Seat Belt"
+    },
+    {
+      "id": "449",
+      "name": "Serving Tray"
+    },
+    {
+      "id": "453",
+      "name": "Shelf"
+    },
+    {
+      "id": "455",
+      "name": "Shirt"
+    },
+    {
+      "id": "456",
+      "name": "Shorts"
+    },
+    {
+      "id": "463",
+      "name": "Skirt"
+    },
+    {
+      "id": "476",
+      "name": "Sock"
+    },
+    {
+      "id": "477",
+      "name": "Sofa Bed"
+    },
+    {
+      "id": "478",
+      "name": "Sombrero"
+    },
+    {
+      "id": "485",
+      "name": "Sports Uniform"
+    },
+    {
+      "id": "492",
+      "name": "Stationary Bicycle"
+    },
+    {
+      "id": "493",
+      "name": "Stethoscope"
+    },
+    {
+      "id": "498",
+      "name": "Stretcher"
+    },
+    {
+      "id": "499",
+      "name": "Couch"
+    },
+    {
+      "id": "502",
+      "name": "Suit"
+    },
+    {
+      "id": "504",
+      "name": "Sun Hat"
+    },
+    {
+      "id": "509",
+      "name": "Swim Cap"
+    },
+    {
+      "id": "511",
+      "name": "Swimwear"
+    },
+    {
+      "id": "514",
+      "name": "Table"
+    },
+    {
+      "id": "515",
+      "name": "Table Tennis Racket"
+    },
+    {
+      "id": "525",
+      "name": "Teddy Bear"
+    },
+    {
+      "id": "531",
+      "name": "Tiara"
+    },
+    {
+      "id": "551",
+      "name": "Training Bench"
+    },
+    {
+      "id": "557",
+      "name": "Jeans"
+    },
+    {
+      "id": "587",
+      "name": "Window"
+    },
+    {
+      "id": "588",
+      "name": "Window Blind"
+    },
+    {
+      "id": "591",
+      "name": "Wine Rack"
+    }
+  ],
+  "Mixed Organics": [
+    {
+      "id": "120",
+      "name": "Coffee"
+    },
+    {
+      "id": "258",
+      "name": "Houseplant"
+    },
+    {
+      "id": "287",
+      "name": "Juice"
+    },
+    {
+      "id": "305",
+      "name": "Lavender (Plant)"
+    },
+    {
+      "id": "311",
+      "name": "Flower"
+    },
+    {
+      "id": "385",
+      "name": "Picnic Basket"
+    },
+    {
+      "id": "393",
+      "name": "Plant"
+    },
+    {
+      "id": "553",
+      "name": "Tree"
+    }
+  ],
+  "Glass": [
+    {
+      "id": "217",
+      "name": "Glasses"
+    },
+    {
+      "id": "335",
+      "name": "Mirror"
+    },
+    {
+      "id": "395",
+      "name": "Plate"
+    },
+    {
+      "id": "565",
+      "name": "Vase"
+    },
+    {
+      "id": "590",
+      "name": "Wine Glass"
+    },
+    {
+      "id": "32",
+      "name": "Beaker"
+    },
+    {
+      "id": "79",
+      "name": "Cake Stand"
+    },
+    {
+      "id": "328",
+      "name": "Measuring Cup"
+    },
+    {
+      "id": "345",
+      "name": "Mug"
+    },
+    {
+      "id": "434",
+      "name": "Saucer"
+    },
+    {
+      "id": "505",
+      "name": "Sunglasses"
+    },
+    {
+      "id": "524",
+      "name": "Tea Pot"
+    },
+    {
+      "id": "589",
+      "name": "Wine"
+    },
+    {
+      "id": "396",
+      "name": "Platter"
+    }
+  ],
+  "Poultry": [
+    {
+      "id": "108",
+      "name": "Chicken"
+    },
+    {
+      "id": "174",
+      "name": "Duck"
+    },
+    {
+      "id": "225",
+      "name": "Goose"
+    },
+    {
+      "id": "508",
+      "name": "Swan"
+    }
+  ],
+  "Beef": [],
+  "Food Waste": [
+    {
+      "id": "78",
+      "name": "Cake"
+    },
+    {
+      "id": "86",
+      "name": "Candy"
+    },
+    {
+      "id": "154",
+      "name": "Dessert"
+    },
+    {
+      "id": "207",
+      "name": "French Fries"
+    },
+    {
+      "id": "233",
+      "name": "Hamburger"
+    },
+    {
+      "id": "256",
+      "name": "Hot Dog"
+    },
+    {
+      "id": "316",
+      "name": "Lobster"
+    },
+    {
+      "id": "362",
+      "name": "Oyster"
+    },
+    {
+      "id": "372",
+      "name": "Pasta"
+    },
+    {
+      "id": "391",
+      "name": "Pizza"
+    },
+    {
+      "id": "433",
+      "name": "Sandwich"
+    },
+    {
+      "id": "459",
+      "name": "Shrimp"
+    },
+    {
+      "id": "507",
+      "name": "Sushi"
+    },
+    {
+      "id": "16",
+      "name": "Bagel"
+    },
+    {
+      "id": "17",
+      "name": "Baked Goods"
+    },
+    {
+      "id": "37",
+      "name": "Beer"
+    },
+    {
+      "id": "72",
+      "name": "Burrito"
+    },
+    {
+      "id": "117",
+      "name": "Cocktail"
+    },
+    {
+      "id": "166",
+      "name": "Doughnut"
+    },
+    {
+      "id": "171",
+      "name": "Drink"
+    },
+    {
+      "id": "178",
+      "name": "Egg (Food)"
+    },
+    {
+      "id": "186",
+      "name": "Fast Food"
+    },
+    {
+      "id": "192",
+      "name": "Fish"
+    },
+    {
+      "id": "199",
+      "name": "Food"
+    },
+    {
+      "id": "229",
+      "name": "Guacamole"
+    },
+    {
+      "id": "344",
+      "name": "Muffin"
+    },
+    {
+      "id": "445",
+      "name": "Seafood"
+    },
+    {
+      "id": "446",
+      "name": "Seahorse"
+    },
+    {
+      "id": "468",
+      "name": "Snack"
+    },
+    {
+      "id": "501",
+      "name": "Sandwich"
+    },
+    {
+      "id": "518",
+      "name": "Taco"
+    },
+    {
+      "id": "521",
+      "name": "Tart"
+    },
+    {
+      "id": "523",
+      "name": "Tea"
+    },
+    {
+      "id": "571",
+      "name": "Waffle"
+    },
+    {
+      "id": "132",
+      "name": "Cookie"
+    },
+    {
+      "id": "143",
+      "name": "Croissant"
+    },
+    {
+      "id": "365",
+      "name": "Pancake"
+    },
+    {
+      "id": "373",
+      "name": "Pastry"
+    },
+    {
+      "id": "400",
+      "name": "Popcorn"
+    },
+    {
+      "id": "407",
+      "name": "Pretzel"
+    },
+    {
+      "id": "430",
+      "name": "Salad"
+    }
+  ],
+  "Fruit and Vegetables": [
+    {
+      "id": "10",
+      "name": "Apple"
+    },
+    {
+      "id": "21",
+      "name": "Banana"
+    },
+    {
+      "id": "67",
+      "name": "Broccoli"
+    },
+    {
+      "id": "76",
+      "name": "Cabbage"
+    },
+    {
+      "id": "92",
+      "name": "Carrot"
+    },
+    {
+      "id": "119",
+      "name": "Coconut"
+    },
+    {
+      "id": "146",
+      "name": "Cucumber"
+    },
+    {
+      "id": "226",
+      "name": "Grape"
+    },
+    {
+      "id": "227",
+      "name": "Grapefruit"
+    },
+    {
+      "id": "306",
+      "name": "Lemon"
+    },
+    {
+      "id": "323",
+      "name": "Mango"
+    },
+    {
+      "id": "347",
+      "name": "Mushroom"
+    },
+    {
+      "id": "374",
+      "name": "Peach"
+    },
+    {
+      "id": "375",
+      "name": "Pear"
+    },
+    {
+      "id": "389",
+      "name": "Pineapple"
+    },
+    {
+      "id": "399",
+      "name": "Pomegranate"
+    },
+    {
+      "id": "404",
+      "name": "Potato"
+    },
+    {
+      "id": "409",
+      "name": "Pumpkin"
+    },
+    {
+      "id": "414",
+      "name": "Radish"
+    },
+    {
+      "id": "496",
+      "name": "Strawberry"
+    },
+    {
+      "id": "540",
+      "name": "Tomato"
+    },
+    {
+      "id": "579",
+      "name": "Watermelon"
+    },
+    {
+      "id": "12",
+      "name": "Artichoke"
+    },
+    {
+      "id": "39",
+      "name": "Bell Pepper"
+    },
+    {
+      "id": "89",
+      "name": "Cantaloupe"
+    },
+    {
+      "id": "210",
+      "name": "Fruit"
+    },
+    {
+      "id": "213",
+      "name": "Asparagus"
+    },
+    {
+      "id": "486",
+      "name": "Squash (Plant)"
+    },
+    {
+      "id": "566",
+      "name": "Vegetable"
+    },
+    {
+      "id": "592",
+      "name": "Winter Melon"
+    },
+    {
+      "id": "600",
+      "name": "Zucchini"
+    },
+    {
+      "id": "125",
+      "name": "Common Fig"
+    },
+    {
+      "id": "356",
+      "name": "Orange / Tangerine"
+    }
+  ],
+  "Diary Products": [
+    {
+      "id": "105",
+      "name": "Cheese"
+    },
+    {
+      "id": "273",
+      "name": "Ice Cream"
+    },
+    {
+      "id": "151",
+      "name": "Dairy Product"
+    },
+    {
+      "id": "333",
+      "name": "Milk"
+    },
+    {
+      "id": "140",
+      "name": "Cream"
+    }
+  ],
+  "Bread": [
+    {
+      "id": "65",
+      "name": "Bread"
+    }
+  ],
+  "Grains": [],
+  "Carpet": [],
+  "Structural Steel": [],
+  "Corrugated Containers": [
+    {
+      "id": "62",
+      "name": "Box"
+    }
+  ],
+  "Electronic Peripherals": [
+    {
+      "id": "331",
+      "name": "Microphone"
+    },
+    {
+      "id": "343",
+      "name": "Computer Mouse"
+    },
+    {
+      "id": "127",
+      "name": "Computer Keyboard"
+    },
+    {
+      "id": "129",
+      "name": "Computer Mouse"
+    },
+    {
+      "id": "244",
+      "name": "Headphones"
+    }
+  ],
+  "Display Panels": [
+    {
+      "id": "128",
+      "name": "Computer Monitor"
+    },
+    {
+      "id": "527",
+      "name": "Television"
+    }
+  ],
+  "Portable Electronic Devices": [
+    {
+      "id": "82",
+      "name": "Camera"
+    },
+    {
+      "id": "304",
+      "name": "Laptop"
+    },
+    {
+      "id": "577",
+      "name": "Watch"
+    },
+    {
+      "id": "420",
+      "name": "Remote Control"
+    }
+  ],
+  "Hard-copy Devices": [
+    {
+      "id": "408",
+      "name": "Printer"
+    }
+  ],
+  "Copper Wire": [],
+  "Yard Trimmings": [
+    {
+      "id": "195",
+      "name": "Flower"
+    },
+    {
+      "id": "112",
+      "name": "Christmas Tree"
+    },
+    {
+      "id": "126",
+      "name": "Common Sunflower"
+    },
+    {
+      "id": "427",
+      "name": "Flower"
+    },
+    {
+      "id": "586",
+      "name": "Willow"
+    }
+  ],
+  "Branches": [],
+  "Leaves": [
+    {
+      "id": "324",
+      "name": "Maple"
+    }
+  ],
+  "Grass": [],
+  "Tires": [
+    {
+      "id": "536",
+      "name": "Tire"
+    },
+    {
+      "id": "582",
+      "name": "Tire"
+    }
+  ],
+  "Fly Ash": [],
+  "Drywall": [],
+  "Fiberglass Insulation": [],
+  "Clay Bricks": [],
+  "Concrete": [],
+  "Textbooks": [
+    {
+      "id": "54",
+      "name": "Book"
+    }
+  ],
+  "Office Paper": [],
+  "Vinyl Flooring": [],
+  "Wood Flooring": [],
+  "Tidak Dikategorikan": [
+    {
+      "id": "3",
+      "name": "Airplane"
+    },
+    {
+      "id": "6",
+      "name": "Ambulance"
+    },
+    {
+      "id": "9",
+      "name": "Antelope"
+    },
+    {
+      "id": "33",
+      "name": "Bear"
+    },
+    {
+      "id": "41",
+      "name": "Bench"
+    },
+    {
+      "id": "42",
+      "name": "Bicycle"
+    },
+    {
+      "id": "52",
+      "name": "Boat"
+    },
+    {
+      "id": "73",
+      "name": "Bus"
+    },
+    {
+      "id": "75",
+      "name": "Butterfly"
+    },
+    {
+      "id": "81",
+      "name": "Camel"
+    },
+    {
+      "id": "90",
+      "name": "Car"
+    },
+    {
+      "id": "96",
+      "name": "Cat"
+    },
+    {
+      "id": "139",
+      "name": "Crab"
+    },
+    {
+      "id": "152",
+      "name": "Deer"
+    },
+    {
+      "id": "160",
+      "name": "Dog"
+    },
+    {
+      "id": "163",
+      "name": "Dolphin"
+    },
+    {
+      "id": "179",
+      "name": "Elephant"
+    },
+    {
+      "id": "190",
+      "name": "Fire hydrant"
+    },
+    {
+      "id": "215",
+      "name": "Giraffe"
+    },
+    {
+      "id": "221",
+      "name": "Goldfish"
+    },
+    {
+      "id": "247",
+      "name": "Helicopter"
+    },
+    {
+      "id": "255",
+      "name": "Horse"
+    },
+    {
+      "id": "284",
+      "name": "Jellyfish"
+    },
+    {
+      "id": "313",
+      "name": "Lion"
+    },
+    {
+      "id": "340",
+      "name": "Monkey"
+    },
+    {
+      "id": "342",
+      "name": "Motorcycle"
+    },
+    {
+      "id": "370",
+      "name": "Parking meter"
+    },
+    {
+      "id": "371",
+      "name": "Parrot"
+    },
+    {
+      "id": "379",
+      "name": "Penguin"
+    },
+    {
+      "id": "381",
+      "name": "Person"
+    },
+    {
+      "id": "387",
+      "name": "Pig"
+    },
+    {
+      "id": "411",
+      "name": "Rabbit"
+    },
+    {
+      "id": "452",
+      "name": "Sheep"
+    },
+    {
+      "id": "495",
+      "name": "Stop sign"
+    },
+    {
+      "id": "538",
+      "name": "Toilet"
+    },
+    {
+      "id": "548",
+      "name": "Traffic light"
+    },
+    {
+      "id": "549",
+      "name": "Traffic sign"
+    },
+    {
+      "id": "550",
+      "name": "Train"
+    },
+    {
+      "id": "558",
+      "name": "Truck"
+    },
+    {
+      "id": "564",
+      "name": "Van"
+    },
+    {
+      "id": "599",
+      "name": "Zebra"
+    },
+    {
+      "id": "2",
+      "name": "Aircraft"
+    },
+    {
+      "id": "11",
+      "name": "Armadillo"
+    },
+    {
+      "id": "8",
+      "name": "Ant"
+    },
+    {
+      "id": "7",
+      "name": "Animal"
+    },
+    {
+      "id": "35",
+      "name": "Bee"
+    },
+    {
+      "id": "5",
+      "name": "Alpaca"
+    },
+    {
+      "id": "18",
+      "name": "Balance beam"
+    },
+    {
+      "id": "28",
+      "name": "Bat (Animal)"
+    },
+    {
+      "id": "36",
+      "name": "Beehive"
+    },
+    {
+      "id": "38",
+      "name": "Beetle"
+    },
+    {
+      "id": "46",
+      "name": "Billboard"
+    },
+    {
+      "id": "49",
+      "name": "Bird"
+    },
+    {
+      "id": "51",
+      "name": "Blue jay"
+    },
+    {
+      "id": "53",
+      "name": "Bomb"
+    },
+    {
+      "id": "24",
+      "name": "Barge"
+    },
+    {
+      "id": "63",
+      "name": "Boy"
+    },
+    {
+      "id": "69",
+      "name": "Brown bear"
+    },
+    {
+      "id": "71",
+      "name": "Bull"
+    },
+    {
+      "id": "70",
+      "name": "Building"
+    },
+    {
+      "id": "91",
+      "name": "Carnivore"
+    },
+    {
+      "id": "88",
+      "name": "Canoe"
+    },
+    {
+      "id": "98",
+      "name": "Caterpillar"
+    },
+    {
+      "id": "102",
+      "name": "Centipede"
+    },
+    {
+      "id": "106",
+      "name": "Cheetah"
+    },
+    {
+      "id": "95",
+      "name": "Castle"
+    },
+    {
+      "id": "99",
+      "name": "Cattle"
+    },
+    {
+      "id": "167",
+      "name": "Dragonfly"
+    },
+    {
+      "id": "176",
+      "name": "Eagle"
+    },
+    {
+      "id": "184",
+      "name": "Falcon"
+    },
+    {
+      "id": "191",
+      "name": "Fireplace"
+    },
+    {
+      "id": "201",
+      "name": "Football"
+    },
+    {
+      "id": "206",
+      "name": "Fox"
+    },
+    {
+      "id": "209",
+      "name": "Frog"
+    },
+    {
+      "id": "216",
+      "name": "Girl"
+    },
+    {
+      "id": "219",
+      "name": "Goat"
+    },
+    {
+      "id": "223",
+      "name": "Golf cart"
+    },
+    {
+      "id": "224",
+      "name": "Gondola"
+    },
+    {
+      "id": "235",
+      "name": "Hamster"
+    },
+    {
+      "id": "238",
+      "name": "Handgun"
+    },
+    {
+      "id": "239",
+      "name": "Harbor seal"
+    },
+    {
+      "id": "251",
+      "name": "Hippopotamus"
+    },
+    {
+      "id": "259",
+      "name": "Human arm"
+    },
+    {
+      "id": "260",
+      "name": "Human beard"
+    },
+    {
+      "id": "261",
+      "name": "Human body"
+    },
+    {
+      "id": "262",
+      "name": "Human ear"
+    },
+    {
+      "id": "263",
+      "name": "Human eye"
+    },
+    {
+      "id": "264",
+      "name": "Human face"
+    },
+    {
+      "id": "265",
+      "name": "Human foot"
+    },
+    {
+      "id": "266",
+      "name": "Human hair"
+    },
+    {
+      "id": "267",
+      "name": "Human hand"
+    },
+    {
+      "id": "268",
+      "name": "Human head"
+    },
+    {
+      "id": "269",
+      "name": "Human leg"
+    },
+    {
+      "id": "270",
+      "name": "Human mouth"
+    },
+    {
+      "id": "271",
+      "name": "Human nose"
+    },
+    {
+      "id": "257",
+      "name": "House"
+    },
+    {
+      "id": "276",
+      "name": "Insect"
+    },
+    {
+      "id": "277",
+      "name": "Invertebrate"
+    },
+    {
+      "id": "279",
+      "name": "Isopod"
+    },
+    {
+      "id": "282",
+      "name": "Jaguar (Animal)"
+    },
+    {
+      "id": "288",
+      "name": "Kangaroo"
+    },
+    {
+      "id": "297",
+      "name": "Koala"
+    },
+    {
+      "id": "300",
+      "name": "Ladybug"
+    },
+    {
+      "id": "302",
+      "name": "Land vehicle"
+    },
+    {
+      "id": "310",
+      "name": "Lighthouse"
+    },
+    {
+      "id": "307",
+      "name": "Leopard"
+    },
+    {
+      "id": "321",
+      "name": "Mammal"
+    },
+    {
+      "id": "322",
+      "name": "Man"
+    },
+    {
+      "id": "319",
+      "name": "Lynx"
+    },
+    {
+      "id": "315",
+      "name": "Lizard"
+    },
+    {
+      "id": "312",
+      "name": "Limousine"
+    },
+    {
+      "id": "326",
+      "name": "Marine invertebrates"
+    },
+    {
+      "id": "327",
+      "name": "Marine mammal"
+    },
+    {
+      "id": "341",
+      "name": "Moths and butterflies"
+    },
+    {
+      "id": "346",
+      "name": "Mule"
+    },
+    {
+      "id": "354",
+      "name": "Office building"
+    },
+    {
+      "id": "358",
+      "name": "Ostrich"
+    },
+    {
+      "id": "359",
+      "name": "Otter"
+    },
+    {
+      "id": "361",
+      "name": "Owl"
+    },
+    {
+      "id": "364",
+      "name": "Palm tree"
+    },
+    {
+      "id": "366",
+      "name": "Panda"
+    },
+    {
+      "id": "398",
+      "name": "Polar bear"
+    },
+    {
+      "id": "401",
+      "name": "Porch"
+    },
+    {
+      "id": "402",
+      "name": "Porcupine"
+    },
+    {
+      "id": "412",
+      "name": "Raccoon"
+    },
+    {
+      "id": "417",
+      "name": "Rays and skates"
+    },
+    {
+      "id": "418",
+      "name": "Red panda"
+    },
+    {
+      "id": "421",
+      "name": "Reptile"
+    },
+    {
+      "id": "422",
+      "name": "Rhinoceros"
+    },
+    {
+      "id": "423",
+      "name": "Rifle"
+    },
+    {
+      "id": "440",
+      "name": "Scorpion"
+    },
+    {
+      "id": "443",
+      "name": "Sea lion"
+    },
+    {
+      "id": "444",
+      "name": "Sea turtle"
+    },
+    {
+      "id": "451",
+      "name": "Shark"
+    },
+    {
+      "id": "457",
+      "name": "Shotgun"
+    },
+    {
+      "id": "464",
+      "name": "Skull"
+    },
+    {
+      "id": "465",
+      "name": "Skunk"
+    },
+    {
+      "id": "466",
+      "name": "Skyscraper"
+    },
+    {
+      "id": "470",
+      "name": "Snake"
+    },
+    {
+      "id": "472",
+      "name": "Snowman"
+    },
+    {
+      "id": "473",
+      "name": "Snowmobile"
+    },
+    {
+      "id": "474",
+      "name": "Snowplow"
+    },
+    {
+      "id": "469",
+      "name": "Snail"
+    },
+    {
+      "id": "479",
+      "name": "Sparrow"
+    },
+    {
+      "id": "482",
+      "name": "Spider"
+    },
+    {
+      "id": "488",
+      "name": "Squirrel"
+    },
+    {
+      "id": "489",
+      "name": "Stairs"
+    },
+    {
+      "id": "491",
+      "name": "Starfish"
+    },
+    {
+      "id": "500",
+      "name": "Submarine"
+    },
+    {
+      "id": "510",
+      "name": "Swimming pool"
+    },
+    {
+      "id": "519",
+      "name": "Tank"
+    },
+    {
+      "id": "522",
+      "name": "Taxi"
+    },
+    {
+      "id": "532",
+      "name": "Tick"
+    },
+    {
+      "id": "534",
+      "name": "Tiger"
+    },
+    {
+      "id": "544",
+      "name": "Tortoise"
+    },
+    {
+      "id": "546",
+      "name": "Tower"
+    },
+    {
+      "id": "560",
+      "name": "Turkey"
+    },
+    {
+      "id": "561",
+      "name": "Turtle"
+    },
+    {
+      "id": "563",
+      "name": "Unicycle"
+    },
+    {
+      "id": "567",
+      "name": "Vehicle"
+    },
+    {
+      "id": "578",
+      "name": "Watercraft"
+    },
+    {
+      "id": "580",
+      "name": "Weapon"
+    },
+    {
+      "id": "581",
+      "name": "Whale"
+    },
+    {
+      "id": "594",
+      "name": "Woman"
+    },
+    {
+      "id": "596",
+      "name": "Woodpecker"
+    },
+    {
+      "id": "597",
+      "name": "Worm"
+    },
+    {
+      "id": "84",
+      "name": "Canary"
+    },
+    {
+      "id": "131",
+      "name": "Convenience store"
+    },
+    {
+      "id": "142",
+      "name": "Crocodile"
+    },
+    {
+      "id": "158",
+      "name": "Dinosaur"
+    },
+    {
+      "id": "205",
+      "name": "Fountain"
+    },
+    {
+      "id": "246",
+      "name": "Hedgehog"
+    },
+    {
+      "id": "253",
+      "name": "Honeycomb"
+    },
+    {
+      "id": "285",
+      "name": "Jet ski"
+    },
+    {
+      "id": "320",
+      "name": "Magpie"
+    },
+    {
+      "id": "330",
+      "name": "Medical equipment"
+    },
+    {
+      "id": "336",
+      "name": "Missile"
+    },
+    {
+      "id": "355",
+      "name": "Office supplies"
+    },
+    {
+      "id": "416",
+      "name": "Raven"
+    },
+    {
+      "id": "425",
+      "name": "Rocket"
+    },
+    {
+      "id": "426",
+      "name": "Roller skates"
+    },
+    {
+      "id": "454",
+      "name": "Shellfish"
+    },
+    {
+      "id": "462",
+      "name": "Ski"
+    },
+    {
+      "id": "487",
+      "name": "Squid"
+    },
+    {
+      "id": "497",
+      "name": "Street light"
+    },
+    {
+      "id": "513",
+      "name": "Syringe"
+    },
+    {
+      "id": "517",
+      "name": "Tableware"
+    },
+    {
+      "id": "554",
+      "name": "Tree house"
+    }
+  ]
+}

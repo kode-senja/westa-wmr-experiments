@@ -1,0 +1,5 @@
+framework,scenario,co2e_kg,co2e_min_kg,co2e_max_kg
+EPA Hub Table 9 (as in app),landfill,2.9326,1.5737,4.3174
+EPA WARM v16,landfill,1.2127,0.7135,1.7377
+EPA WARM v16,combustion,51.4700,32.3973,72.1567
+EPA WARM v16,recycling,-47.2773,-66.6840,-29.2239
